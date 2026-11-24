@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact - Grace Community Church</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>⛪ Grace <span>Community Church</span></h1>
+<nav><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="gallery.html">Gallery</a><a href="contact.html" class="active">Contact</a></nav></header>
+
+<section class="hero"><h2>Contact Us / Prayer Request</h2><p>We would love to hear from you - and pray for you</p></section>
+
+<div class="container">
+<div class="grid">
+<div class="card"><div class="icon">📍</div><h3>Location</h3><p>Grace Community Church<br>Bamunanika, Luwero District, Uganda</p></div>
+<div class="card"><div class="icon">📞</div><h3>Phone</h3><p>Pastor: +256 700 000 000<br>Church: +256 780 000 000</p></div>
+<div class="card"><div class="icon">✉️</div><h3>Email</h3><p>info@gracechurch.com</p></div>
+<div class="card"><div class="icon">⏰</div><h3>Service Time</h3><p>Sunday: 9:00 AM - 12:00 PM<br>Wednesday: 5:00 PM</p></div>
+</div><br>
+
+<form onsubmit="sendPrayer(event)">
+<h3 style="text-align:center;color:#4a1d6e">🙏 Send Prayer Request / Join Church</h3>
+<label>Your Name *</label><input type="text" id="name" placeholder="Your full name" required>
+<label>Phone Number *</label><input type="tel" id="phone" placeholder="0700 000 000" required>
+<label>What do you need?</label>
+<select id="need"><option>Prayer Request</option><option>I Want To Join Church</option><option>I Want To Be Baptized</option><option>I Need Counselling</option><option>Other</option></select>
+<label>Your Message / Prayer Request</label><textarea id="msg" rows="4" placeholder="Write your prayer request here..."></textarea>
+<button class="btn btn-purple" style="width:100%">Send Prayer Request</button>
+<p id="result" style="text-align:center;margin-top:10px;color:green;font-weight:bold"></p>
+</form>
+</div>
+
+<script>
+function sendPrayer(e){e.preventDefault();
+let name=document.getElementById('name').value;
+let need=document.getElementById('need').value;
+document.getElementById('result').innerText="Thank you "+name+"! Your "+need+" is received. Our pastor will pray for you and call you soon. God bless you!";
+}
+</script>
+<footer><h3>Grace Community Church - Bamunanika</h3><p>© 2026 Grace Community Church - You Are Loved</p></footer>
+</body></html>
