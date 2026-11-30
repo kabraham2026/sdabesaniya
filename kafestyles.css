@@ -52,9 +52,9 @@ nav a:hover,nav a.active{color:#ffd700}
 .card img{width:100%;height:250px;object-fit:cover;border-radius:12px}
 .kafee{background:lightblue;padding:25px;border-radius:15px;box-shadow:0 5px 20px rgba(0,0,0,.08);text-align:center}
 .kafee h3{color:black;margin:10px 0} .card .icon{font-size:40px}
-.kafee img{width:100%;height:250px;object-fit:cover;border-radius:12px;display: block;}
+.kafee img{width: 900px;;height:400px;object-fit:cover;border-radius:12px;display: block;}
 .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:15px}
-.gallery img{width:100%;height:400px;object-fit:cover;border-radius:15px}
+.gallery img{width:100%;height:600px;object-fit:cover;border-radius:15px}
 .verse{background:#fff3cd;padding:25px;border-radius:15px;text-align:center;font-style:italic;font-size:18px;border-left:6px solid #ffd700;margin:20px 0}
 .pastor{background:brown;border-radius:15px;overflow:hidden;box-shadow:0 5px 20px rgba(0,0,0,.08);text-align:center}
 .pastor img{width:100%;height:850px;object-fit:cover} .pastor div{padding:20px}
