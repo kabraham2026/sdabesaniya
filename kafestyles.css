@@ -49,7 +49,8 @@ nav a:hover,nav a.active{color:#ffd700}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
 .card{background:limegreen;padding:25px;border-radius: 8px;box-shadow:0 5px 20px rgba(0,0,0,.08);text-align:center}
 .card h3{color:red;margin:10px 0} .card .icon{font-size:40px}
-.card img{width:100%;height:400px;object-fit:cover;border-radius:8px}
+.card h4{color:blueviolet;margin:10px 0}
+.card img{width:100%;height:600px;object-fit:cover;border-radius:8px}
 .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:15px}
 .gallery img{width:100%;height:600px;object-fit:cover;border-radius:15px}
 .verse{background:#fff3cd;padding:25px;border-radius:15px;text-align:center;font-style:italic;font-size:18px;border-left:6px solid #ffd700;margin:20px 0}
