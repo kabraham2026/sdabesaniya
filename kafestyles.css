@@ -50,9 +50,9 @@ nav a:hover,nav a.active{color:#ffd700}
 .card{background:limegreen;padding:25px;border-radius:15px;box-shadow:0 5px 20px rgba(0,0,0,.08);text-align:center}
 .card h3{color:red;margin:10px 0} .card .icon{font-size:40px}
 .card img{width:100%;height:250px;object-fit:cover;border-radius:12px}
-.kafee{background:lightblue;padding:25px;border-radius:15px;box-shadow:0 5px 20px rgba(0,0,0,.08);text-align:center}
-.kafee h3{color:black;margin:10px 0} .card .icon{font-size:40px}
-.kafee img{width: 100%;;height:600px;object-fit:cover;border-radius:12px;display: block;}
+.card1{background:lightblue;padding:25px;border-radius:15px;box-shadow:0 5px 20px rgba(0,0,0,.08);text-align:center}
+.card1 h3{color:black;margin:10px 0} .card .icon{font-size:40px}
+.card1 img{width: 100%;;height:600px;max-width: 600px;object-fit:cover;border-radius:12px;display: block;}
 .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:15px}
 .gallery img{width:100%;height:600px;object-fit:cover;border-radius:15px}
 .verse{background:#fff3cd;padding:25px;border-radius:15px;text-align:center;font-style:italic;font-size:18px;border-left:6px solid #ffd700;margin:20px 0}
